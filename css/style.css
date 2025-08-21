@@ -1,0 +1,12 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+img{
+    height: 100px;
+}
+.box{
+    padding: 2px;
+    background-color: aquamarine;
+    
+}
